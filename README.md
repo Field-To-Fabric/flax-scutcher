@@ -71,3 +71,7 @@ For the turbines:
 Hardware:
 - 24 x m8 threaded insert for wood 13mm length ([Accu](https://www.accu.co.uk/threaded-inserts-for-wood/649066-HCSTIF-M8-13-14-5-BZP))
 - 24 x m8 joint connector bolts ([Accu](https://www.accu.co.uk/search?Length+%28L%29=50+mm&Thread+Size=M8&cs_ids=2272&query=m8+bolt))
+
+For the clamp:
+- 1500mm 30X30mm U-channel
+- 750mm 10x10mm square steel bar
