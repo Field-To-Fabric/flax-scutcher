@@ -24,7 +24,8 @@ One of the turbines will be driven from the motor on one side. On the other side
 
 ### Parts List (UK)
 
-**Motor** 
+Motor and electrics:
+
 - Motor (1500W ebike rear hub conversion kit with freehweel) ([Amazon](https://www.amazon.co.uk/dp/B0F4MY23LT?ref=ppx_yo2ov_dt_b_fed_asin_title))
 - 48V 1500W power supply
 - Emergency stop button ([Amazon](https://www.amazon.co.uk/gp/product/B07LFXB8PF/ref=ox_sc_act_title_2?smid=A1ZJKGYC1NCLC9&psc=1))
@@ -35,9 +36,8 @@ One of the turbines will be driven from the motor on one side. On the other side
 - 3 core electric wire (16awg)
 - 10K potentiometer ([Amazon](https://www.amazon.co.uk/gp/product/B095X7JQP9/ref=sw_img_1?smid=A2L9T8IGQDPJ43&th=1))
 
-**Transmission**
 
-For the motor:
+Transmission:
 
 - 20 teeth 08B1 Roller Chain Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4120-Roller-Chain-Sprocket-6155-p))
 - 1610 taperlock bush, 40mm bore size ([Bearing Boys](https://www.bearingboys.co.uk/1610-Taper-Bushes/161040-Taper-Bush-Dunlop-2316-p))
@@ -52,8 +52,6 @@ For the turbines:
 - 18mm ply
 - Turbine frame timber ([Travis Perkins](https://www.travisperkins.co.uk/treated-timber/25mm-x-50mm-x-3-6m-sawn-softwood-carcassing-treated-green/p/206941))
 - Blade hardwood ([Travis Perkins](https://www.travisperkins.co.uk/planed-hardwood-timber/25mm-x-150mm-hardwood-planed-timber-all-round-red-grandis/p/608003))
-
-
 - 2 x 30 teeth 08B1 Roller Chain Simplex Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4130-Roller-Chain-Sprocket-6195-p))
 - 2 x 2012 taperlock bush, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/2012-Taper-Bushes/20121-Taper-Bush-Dunlop-2373-p))
 - 2 x 20 teeth 08B1 Roller Chain Simplex Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4120-Roller-Chain-Sprocket-6155-p))
@@ -67,6 +65,8 @@ For the turbines:
 - 4 x pillow block bearing, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/UCPUCPX-Pillow-Blocks/UCP20516-Dunlop-1inch-Pillow-Block-Bearing-10790-p))
 - 4 x 2 bolt flanged bearing, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/2-Bolt-Flanged-Bearings/UCFL20516-Dunlop-2-Bolt-Oval-Flange-Bearing-with-1inch-Bearing-Insert--10919-p)) 
 - 4 x 350mm 30x30 (or 40x40) aluminium extrusion bars (with m6 t-nuts and bolts)
+- 2 x 1m 45x45 aluminium extrusion with 10mm slot ([KJN Automation](https://www.aluminium-profile.co.uk/45x45-heavy-aluminium-profile-kjn990520/))
+- 16 x M8 t-nut for 10mm slot ((KJN Automation)[https://www.aluminium-profile.co.uk/m8-t-nut-10pk-kjn530287/])  
 
 Hardware:
 - 24 x m8 threaded insert for wood 13mm length ([Accu](https://www.accu.co.uk/threaded-inserts-for-wood/649066-HCSTIF-M8-13-14-5-BZP))
