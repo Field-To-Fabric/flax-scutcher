@@ -1,26 +1,32 @@
 # flax-scutcher
 Flax scutching machine
 
+ <img src="./img/scutcher-front.jpg" width="1000">
+
 ## Version 1
 
-The flax scutching machine will have two interlocking turbines, each turbine blade will be approx 500mm long.
+The flax scutching machine consists of two interlocking turbines support by a wooden frame. The frame is then boxed in for safety (to contain dust and protect from any bits that might get ejected during scutching). The internal measurements of the frame are 150x70cm.
 
-Rough sketch of a single turbine:
+ <img src="./img/frame-sketch.jpg" width="1000">
 
-<img src="./img/single_turbine_sketch_1.jpg" width="300">  
+ Scutcher frame as constructed by Iris Veentjer:
 
-The turbines will be held in a plywood frame. The axles will be attached to pillow blocks fastened to a 60x60 extrusion bar (itself fastened to the plywood). This will allow the distance between the turbines to be adjusted as we don't yet know what the ideal separation is.
+  <img src="./img/iris-scutcher-frame.jpg" width="1000">
 
-<img src="./img/turbine_frame_sketch.jpg" width="1000">
+ Turbines (without blades), as constructed by Iris Veentjer:
+
+  <img src="./img/iris-turbines.jpg" width="1000">
+
+
+The turbines are supported by pillow blocks fastened to a 40x40 extrusion bar mounted on the frame. This will allow the distance between the turbines to be adjusted as we don't yet know what the ideal separation is.
 
 The flax will be held by a clamp and guided by a U-channel that passes between the two turbines (the flax then falls through an opening in the lid and is caught by the rotating turbine blades):
 
-<img src="./img/turbine_with_flax_sketch.jpg" width="1000">
+<img src="./img/scutcher-action.jpg" width="500">
 
-One of the turbines will be driven from the motor on one side. On the other side the two turbines are linked in such a way that they are driven in opposite directions. Here is a sketch of this transmission arrangement:
+One of the turbines will be driven from the motor on one side. On the other side the two turbines are linked in such a way that they are driven in opposite directions:
 
-
-<img src="./img/turbine_transmission.jpg" width="1000">
+<img src="./img/scutcher-back.jpg" width="1000">
 
 ### Parts List (UK)
 
