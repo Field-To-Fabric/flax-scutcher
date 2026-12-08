@@ -43,6 +43,7 @@ Transmission:
 - 1610 taperlock bush, 40mm bore size ([Bearing Boys](https://www.bearingboys.co.uk/1610-Taper-Bushes/161040-Taper-Bush-Dunlop-2316-p))
 - 95 teeth 08B1 Roller Chain Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4195-Roller-Chain-Sprocket-6213-p))
 - 2012 taperlock bush, 1inch bore ([Bearing Boys](https://www.bearingboys.co.uk/2012-Taper-Bushes/20121-Taper-Bush-Dunlop-2373-p))
+- 14 teeth 08B1 Roller Chain Simplex Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4114-Roller-Chain-Sprocket-277052-p))
 - 1008 taper bush 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/1008-Taper-Bushes/10081-Dunlop-Taper-Bush-with-1inch-Bore-2216-p))
 - 2 x 2 bolt flanged bearing, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/2-Bolt-Flanged-Bearings/UCFL20516-Dunlop-2-Bolt-Oval-Flange-Bearing-with-1inch-Bearing-Insert--10919-p))
 - 200mm 1 inch mild steel tube
@@ -55,11 +56,10 @@ For the turbines:
 - 2 x 30 teeth 08B1 Roller Chain Simplex Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4130-Roller-Chain-Sprocket-6195-p))
 - 2 x 2012 taperlock bush, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/2012-Taper-Bushes/20121-Taper-Bush-Dunlop-2373-p))
 - 2 x 20 teeth 08B1 Roller Chain Simplex Sprocket ([Bearing Boys](https://www.bearingboys.co.uk/08B1-12inch-Simplex-Sprockets/4120-Roller-Chain-Sprocket-6155-p))
-- 2 x 1610 taperlock bush, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/product.cgi?id=2322&action=addtobasket&qty=1))
+- 2 x 1610 taper bush, 1 inch bore ([Bearing boys](https://www.bearingboys.co.uk/1610-Taper-Bushes/16101-Taper-Bush-Dunlop-2322-p))
 - 5m 08B1 chain
 - 3 x simplex connecting links
 - 4 x bolt on hub ([Bearing boys](https://www.bearingboys.co.uk/Bolt-On-Hubs/BF16-Bolt-on-Hub--Taper-Bush-91121-p))
-- 4 x 1610 taper bush ([Bearing boys](https://www.bearingboys.co.uk/1610-Taper-Bushes/16101-Taper-Bush-Dunlop-2322-p))
 - 2 x 1m 1inch mild steel tube (3mm wall)
 - 2 x 200mm mild steel tube (3mm wall)
 - 4 x pillow block bearing, 1 inch bore ([Bearing Boys](https://www.bearingboys.co.uk/UCPUCPX-Pillow-Blocks/UCP20516-Dunlop-1inch-Pillow-Block-Bearing-10790-p))
