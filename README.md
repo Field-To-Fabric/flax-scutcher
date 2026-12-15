@@ -5,7 +5,7 @@ Flax scutching machine
 
 ## Version 1
 
-The flax scutching machine consists of two interlocking turbines support by a wooden frame. The frame is then boxed in for safety (to contain dust and protect from any bits that might get ejected during scutching). The internal measurements of the frame are 150x70cm.
+The flax scutching machine consists of two interlocking turbines support by a wooden frame. The frame is then boxed in for safety (to contain dust and protect from any bits that might get ejected during scutching). The internal measurements of the frame are 150x67cm (not 70 as in the image).
 
  <img src="./img/frame-sketch.jpg" width="1000">
 
