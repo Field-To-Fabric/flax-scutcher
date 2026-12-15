@@ -15,7 +15,13 @@ The flax scutching machine consists of two interlocking turbines support by a wo
 
  Turbines (without blades), as constructed by Iris Veentjer:
 
-  <img src="./img/iris-turbines.jpg" width="1000">
+<img src="./img/iris-turbines.jpg" width="1000">
+
+Turbine dimensions:
+
+<img src="./img/single_turbine_sketch_1.jpg" width="1000">
+
+There are various different ways to make the blades. They could also be made from smaller pieces of wood, edged with thin metal strips instead of having angled edges.
 
 
 The turbines are supported by pillow blocks fastened to a 40x40 extrusion bar mounted on the frame. This will allow the distance between the turbines to be adjusted as we don't yet know what the ideal separation is.
